@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply font-sans text-ice;background:radial-gradient(900px 500px at 10% -10%,rgba(52,120,246,.28),transparent),radial-gradient(700px 500px at 100% 100%,rgba(139,190,255,.15),transparent),#071629;min-height:100vh}
+.glass{background:linear-gradient(145deg,rgba(16,43,80,.8),rgba(7,22,41,.65));backdrop-filter:blur(14px);border:1px solid rgba(139,190,255,.16);box-shadow:0 12px 40px -12px rgba(0,0,0,.7),inset 0 1px 0 rgba(220,235,255,.07)}
+.inp{@apply mt-1 w-full rounded-xl bg-navy/70 border border-sky/20 px-3 py-2 text-ice outline-none focus:border-electric text-sm}
+.btn{@apply rounded-xl bg-gradient-to-r from-electric to-[#1f5fd6] px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-electric/30 hover:brightness-110 disabled:opacity-60 transition}
+.btn2{@apply rounded-xl border border-sky/25 px-4 py-2 text-sm text-sky hover:bg-royal transition}
+.lbl{@apply text-xs uppercase tracking-widest text-sky/70}
